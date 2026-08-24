@@ -1,0 +1,14 @@
+# Sample OpenSSH client configuration used by the tests.
+
+Host bastion
+    HostName bastion.internal
+    User deploy
+    ForwardAgent no
+
+Host bastion
+    User deploy
+
+Host internal
+    HostName bastion.internal
+    User deploy
+    Port 2222
